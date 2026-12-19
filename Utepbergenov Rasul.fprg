@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Utepbergenov Rasul"/>
+        <attribute name="authors" value="8Jup2"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-19 04:37:14 "/>
+        <attribute name="created" value="OEp1cDI7RElHSVRBTF9VWjsyMDI2LTEyLTE5OyIwNDowNzozMiAiOzIzODM="/>
+        <attribute name="edited" value="OEp1cDI7RElHSVRBTF9VWjsyMDI2LTEyLTE5OyIwNDozNzoxNCAiOzE7MjQ5NA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Real" array="False" size=""/>
+            <declare name="i" type="String" array="False" size=""/>
+            <assign variable="i" expression="&quot;awa&quot;"/>
+            <while expression="i=&quot;awa&quot;">
+                <output expression="&quot;san kiritin&quot;" newline="True"/>
+                <input variable="a"/>
+                <if expression="a&lt;0">
+                    <then>
+                        <output expression="&quot;Bul teris san&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <if expression="a%2==0">
+                            <then>
+                                <output expression="&quot;bul jup san&quot;" newline="True"/>
+                            </then>
+                            <else>
+                                <output expression="&quot;Bul taq san&quot;" newline="True"/>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+                <output expression="&quot;Qaytadan oynaysizba&quot;" newline="True"/>
+                <input variable="i"/>
+            </while>
+        </body>
+    </function>
+</flowgorithm>
